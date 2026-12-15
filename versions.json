@@ -8,6 +8,14 @@
     "date": "2026-12-15T16:04:18.332Z"
   },
   {
+    "id": "codex-compact-menus",
+    "label": "codex/compact-menus",
+    "branch": "codex/compact-menus",
+    "path": "branches/codex-compact-menus/",
+    "sha": "0d42902",
+    "date": "2026-12-15T16:27:35.892Z"
+  },
+  {
     "id": "codex-gameplay-qa",
     "label": "codex/gameplay-qa",
     "branch": "codex/gameplay-qa",
