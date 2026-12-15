@@ -40,6 +40,7 @@
   function build(versions) {
     var cur = currentId(versions);
     var host = document.createElement('div');
+    host.id = 'cc-version-switcher';
     host.style.cssText = 'position:fixed;inset:0;pointer-events:none;z-index:2147483000;';
     var shadow = host.attachShadow({ mode: 'open' });
     shadow.innerHTML =
